@@ -50,7 +50,7 @@ const NOT_FOUND_HTML = `<!DOCTYPE html>
 <body>
   <main class="error-page">
     <div class="container error-page__inner">
-      <p class="eyebrow">BOXSTUDIO.CC // ERROR 404</p>
+      <p class="eyebrow">BOXSTUDIO RESEARCH // ERROR 404</p>
       <h1 class="display-xl">Page not found.</h1>
       <p class="lead">The requested path does not exist in the BoxStudio Research archive.</p>
       <div class="button-row">
