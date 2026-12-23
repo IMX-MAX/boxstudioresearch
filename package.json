@@ -1,0 +1,12 @@
+{
+  "name": "boxstudio-research",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BoxStudio Research — interdisciplinary research bridging life sciences, natural sciences, and neural network AI for human-aligned productivity.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
