@@ -2021,6 +2021,248 @@ button {
   color: rgba(250, 251, 246, 0.64);
 }
 
+/* Institutional Verification Facts Grid, PI Directory & Research Groups */
+.facts-grid {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--color-border-strong);
+  border-left: 1px solid var(--color-border-strong);
+  background-color: var(--color-paper);
+}
+
+.fact-cell {
+  padding: 1.45rem 1.6rem;
+  border-right: 1px solid var(--color-border-strong);
+  border-bottom: 1px solid var(--color-border-strong);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.fact-cell__label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-cobalt);
+}
+
+.fact-cell__value {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--color-ink);
+  overflow-wrap: anywhere;
+}
+
+.fact-copy-btn {
+  margin-left: 0.5rem;
+  padding: 0.25rem 0.55rem;
+  font-size: 0.72rem;
+  vertical-align: middle;
+}
+
+.verification-strip {
+  margin: 0 0 2rem;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-surface);
+  overflow: hidden;
+}
+
+.verification-strip__item {
+  padding: 1.1rem 1.3rem;
+  border-right: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+.verification-strip__item:last-child {
+  border-right: none;
+}
+
+.verification-strip__label {
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-ink-subtle);
+}
+
+.verification-strip__value {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  overflow-wrap: anywhere;
+}
+
+.pi-directory-card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+  align-items: start;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+.pi-directory-card__avatar {
+  width: clamp(120px, 14vw, 160px);
+  height: clamp(120px, 14vw, 160px);
+  border-radius: var(--radius-md);
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.pi-directory-card__meta {
+  margin: 0.65rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 1.5rem;
+  font-size: 0.9375rem;
+  color: var(--color-ink-muted);
+}
+
+.pi-directory-card__meta strong {
+  color: var(--color-ink);
+}
+
+.pi-groups-list {
+  margin: 1rem 0 0;
+  padding: 0.95rem 0 0 1.15rem;
+  border-top: 1px solid var(--color-border);
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.94rem;
+  font-weight: 500;
+  color: var(--color-ink);
+}
+
+.roster-note {
+  margin: 1.25rem 0 0;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--color-ink-muted);
+  max-width: 72ch;
+}
+
+.groups-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.group-card {
+  background-color: var(--color-paper);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  padding: clamp(1.5rem, 2.5vw, 2rem);
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.band--paper .group-card {
+  background-color: var(--color-surface);
+}
+
+.group-card__num {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-cobalt);
+}
+
+.group-card__lead {
+  margin: 0;
+  padding: 0.75rem 0.95rem;
+  border-radius: var(--radius-xs);
+  background-color: var(--color-periwinkle-soft);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--color-ink);
+}
+
+.band--surface .group-card__lead {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+}
+
+.group-card__scope {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--color-ink-muted);
+}
+
+.group-card__links {
+  margin-top: auto;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1.15rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+
+.breadcrumb-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-bottom: 1.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--color-cobalt);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.breadcrumb-link:hover {
+  color: var(--color-cobalt-dark);
+}
+
+.profile-groups {
+  margin: 1.15rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.profile-groups li {
+  padding: 0.32rem 0.68rem;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--color-border-strong);
+  background-color: var(--color-surface);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--color-ink);
+}
+
+.leadership-spotlight-card {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--color-border);
+}
+
 /* Error Page */
 .error-page {
   min-height: 100vh;
@@ -2047,12 +2289,24 @@ button {
   .simulator,
   .neuro-panel,
   .cta-strip,
-  .page-hero__grid {
+  .page-hero__grid,
+  .groups-grid {
     grid-template-columns: 1fr;
   }
 
-  .pillars-grid {
+  .pillars-grid,
+  .facts-grid,
+  .verification-strip {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .verification-strip__item:nth-child(2) {
+    border-right: none;
+  }
+
+  .verification-strip__item:nth-child(1),
+  .verification-strip__item:nth-child(2) {
+    border-bottom: 1px solid var(--color-border);
   }
 
   .charter-grid,
@@ -2088,7 +2342,8 @@ button {
   }
 
   .spotlight,
-  .profile-hero {
+  .profile-hero,
+  .pi-directory-card {
     grid-template-columns: 1fr;
     align-items: start;
   }
@@ -2098,8 +2353,19 @@ button {
   .pillars-grid,
   .charter-grid,
   .collab-grid,
-  .footer-grid {
+  .footer-grid,
+  .facts-grid,
+  .verification-strip {
     grid-template-columns: 1fr;
+  }
+
+  .verification-strip__item {
+    border-right: none;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .verification-strip__item:last-child {
+    border-bottom: none;
   }
 
   .brand-lockup__divider,

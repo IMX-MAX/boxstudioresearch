@@ -13,6 +13,7 @@ const CLEAN_ROUTES = new Map([
   ['/index', 'index.html'],
   ['/research', 'research.html'],
   ['/framework', 'framework.html'],
+  ['/people', 'people.html'],
   ['/nathan', 'nathan.html'],
 ]);
 
@@ -20,6 +21,7 @@ const ALLOWED_HTML = new Set([
   'index.html',
   'research.html',
   'framework.html',
+  'people.html',
   'nathan.html',
 ]);
 

@@ -13,6 +13,22 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles/main.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ResearchOrganization",
+    "name": "BoxStudio Research",
+    "description": "Independent nonprofit research institute combining life sciences, natural sciences, and neural network artificial intelligence to advance human-aligned decision systems.",
+    "email": "nathan@boxstudio.cc",
+    "nonprofitStatus": "Nonprofit",
+    "member": {
+      "@type": "Person",
+      "name": "Nathan",
+      "jobTitle": "Principal Investigator & Research Group Lead",
+      "email": "mailto:nathan@boxstudio.cc"
+    }
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -28,8 +44,9 @@
 
       <nav class="site-nav" aria-label="Primary navigation">
         <a class="site-nav__link" href="index.html" aria-current="page">Overview</a>
-        <a class="site-nav__link" href="research.html">Science</a>
+        <a class="site-nav__link" href="research.html">Research</a>
         <a class="site-nav__link" href="framework.html">Framework</a>
+        <a class="site-nav__link" href="people.html">People</a>
       </nav>
 
       <div class="site-header__actions">
@@ -45,8 +62,9 @@
   <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
     <ul class="mobile-nav__list">
       <li><a class="mobile-nav__link" href="index.html" aria-current="page">Overview <span aria-hidden="true">→</span></a></li>
-      <li><a class="mobile-nav__link" href="research.html">Science <span aria-hidden="true">→</span></a></li>
+      <li><a class="mobile-nav__link" href="research.html">Research <span aria-hidden="true">→</span></a></li>
       <li><a class="mobile-nav__link" href="framework.html">Framework <span aria-hidden="true">→</span></a></li>
+      <li><a class="mobile-nav__link" href="people.html">People <span aria-hidden="true">→</span></a></li>
     </ul>
     <a class="btn btn--primary" style="width:100%;" href="mailto:nathan@boxstudio.cc">Email nathan@boxstudio.cc</a>
   </nav>
@@ -81,7 +99,7 @@
             </div>
             <div class="hero__meta-item">
               <span class="hero__meta-label">Principal Investigator</span>
-              <a class="hero__meta-value inline-link" href="nathan.html">Nathan</a>
+              <a class="hero__meta-value inline-link" href="nathan.html">Nathan (PI &amp; Group Lead)</a>
             </div>
             <div class="hero__meta-item">
               <span class="hero__meta-label">Contact</span>
@@ -461,19 +479,78 @@
       </div>
     </section>
 
-    <!-- Nathan Principal Investigator Spotlight -->
-    <section class="section band--paper section--flush">
-      <div class="container spotlight">
-        <img class="spotlight__avatar" src="assets/avatar.png" alt="BoxStudio Research avatar representing Nathan" width="196" height="196">
-        <div>
-          <p class="eyebrow">PRINCIPAL INVESTIGATOR</p>
-          <h2 class="display-lg">Nathan</h2>
-          <p class="lead">
-            Principal Investigator at BoxStudio Research, directing interdisciplinary inquiry across life sciences, natural sciences, and neural network artificial intelligence to model what genuinely feels right and sustainable for human decision-making.
+    <!-- Leadership & Research Groups -->
+    <section class="section band--paper section--flush" id="leadership">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">INSTITUTE LEADERSHIP &amp; STRUCTURE</p>
+            <h2 class="display-lg">Principal Investigators &amp; Research Groups</h2>
+          </div>
+          <p class="section-head__desc">
+            Structured like an independent nonprofit research institute, with named scientific leadership across three focused research groups and direct institutional correspondence.
           </p>
-          <div class="button-row">
-            <a class="btn btn--primary" href="nathan.html">Principal Investigator profile</a>
-            <a class="btn btn--ghost" href="mailto:nathan@boxstudio.cc">nathan@boxstudio.cc</a>
+        </div>
+
+        <dl class="verification-strip">
+          <div class="verification-strip__item">
+            <dt class="verification-strip__label">Organization Type</dt>
+            <dd class="verification-strip__value">Nonprofit Research Institute</dd>
+          </div>
+          <div class="verification-strip__item">
+            <dt class="verification-strip__label">PI &amp; Group Lead</dt>
+            <dd class="verification-strip__value"><a class="inline-link" href="nathan.html">Nathan</a></dd>
+          </div>
+          <div class="verification-strip__item">
+            <dt class="verification-strip__label">Research Groups</dt>
+            <dd class="verification-strip__value">3 Active Groups</dd>
+          </div>
+          <div class="verification-strip__item">
+            <dt class="verification-strip__label">Direct Contact</dt>
+            <dd class="verification-strip__value"><a class="inline-link" href="mailto:nathan@boxstudio.cc">nathan@boxstudio.cc</a></dd>
+          </div>
+        </dl>
+
+        <div class="groups-grid">
+          <article class="group-card">
+            <span class="group-card__num">GROUP 01</span>
+            <h3 class="heading-sm">Affective Neuroscience &amp; Biological Valuation</h3>
+            <p class="group-card__lead"><strong>PI / Lead:</strong> <a class="inline-link" href="nathan.html">Nathan</a></p>
+            <p class="group-card__scope">Reward prediction error, hedonic valuation (“liking” vs. “wanting”), interoception, and somatic marker theory.</p>
+          </article>
+
+          <article class="group-card">
+            <span class="group-card__num">GROUP 02</span>
+            <h3 class="heading-sm">Bio-Inspired Neural Computation</h3>
+            <p class="group-card__lead"><strong>PI / Lead:</strong> <a class="inline-link" href="nathan.html">Nathan</a></p>
+            <p class="group-card__scope">Neuromodulated plasticity, spiking neural dynamics (SNNs/STDP), active inference, and multi-objective RL.</p>
+          </article>
+
+          <article class="group-card">
+            <span class="group-card__num">GROUP 03</span>
+            <h3 class="heading-sm">Cognitive Ergonomics &amp; Sustainable Productivity</h3>
+            <p class="group-card__lead"><strong>PI / Lead:</strong> <a class="inline-link" href="nathan.html">Nathan</a></p>
+            <p class="group-card__scope">Cognitive load, Yerkes–Dodson arousal calibration, flow channel modeling, and self-determination metrics.</p>
+          </article>
+        </div>
+
+        <div class="button-row" style="margin-top:1.5rem;">
+          <a class="btn btn--ink btn--sm" href="people.html#groups">View full research groups directory</a>
+        </div>
+
+        <div class="spotlight leadership-spotlight-card">
+          <img class="spotlight__avatar" src="assets/avatar.png" alt="BoxStudio Research avatar representing Principal Investigator Nathan" width="196" height="196">
+          <div>
+            <p class="eyebrow">PRINCIPAL INVESTIGATOR &amp; RESEARCH GROUP LEAD</p>
+            <h3 class="display-md">Nathan</h3>
+            <p class="lead">
+              Principal Investigator &amp; Research Group Lead at BoxStudio Research, directing interdisciplinary inquiry across life sciences, natural sciences, and neural network artificial intelligence to model what genuinely feels right and sustainable for human decision-making.
+            </p>
+            <div class="button-row">
+              <a class="btn btn--primary" href="people.html">People &amp; Research Groups</a>
+              <a class="btn btn--ink" href="nathan.html">Principal Investigator profile</a>
+              <a class="btn btn--ghost" href="mailto:nathan@boxstudio.cc">nathan@boxstudio.cc</a>
+            </div>
           </div>
         </div>
       </div>
@@ -499,21 +576,21 @@
         </div>
 
         <div>
-          <h3 class="footer-heading">Explore</h3>
+          <h3 class="footer-heading">Institute</h3>
           <ul class="footer-links">
             <li><a href="index.html">Overview</a></li>
-            <li><a href="research.html">Science &amp; Field Guide</a></li>
+            <li><a href="research.html">Research &amp; Literature</a></li>
             <li><a href="framework.html">Framework &amp; Ethics</a></li>
-            <li><a href="nathan.html">Nathan — Principal Investigator</a></li>
+            <li><a href="people.html">People &amp; Research Groups</a></li>
           </ul>
         </div>
 
         <div>
-          <h3 class="footer-heading">Institute</h3>
+          <h3 class="footer-heading">Leadership &amp; Verification</h3>
           <ul class="footer-links">
+            <li><a href="nathan.html">Principal Investigator — Nathan</a></li>
+            <li><a href="people.html#groups">Research Groups</a></li>
             <li><a href="framework.html#roadmap">Research Program</a></li>
-            <li><a href="research.html#glossary">Scientific Glossary</a></li>
-            <li><a href="research.html#literature">Verified Literature Library</a></li>
             <li><a href="framework.html#ethics">Ethics &amp; Non-Manipulation Charter</a></li>
           </ul>
         </div>
