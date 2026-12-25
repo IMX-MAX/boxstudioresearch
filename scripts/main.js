@@ -98,44 +98,53 @@
   });
 
   /* -------------------------------------------------------------------------
-     3. Interactive Bio-Neural Alignment Stack (Home)
+     3. Interactive 5-Layer Bio-Neural Alignment Stack (Home)
      ------------------------------------------------------------------------- */
   const STACK_DATA = [
     {
       index: '01',
       eyebrow: 'LAYER 01 // BIOLOGICAL GROUNDING',
       title: 'Interoception & Homeostasis',
-      bio: 'Living organisms continuously track internal physiological state—fatigue, energy budgets, arousal, and stress—using interoceptive feedback to keep the body within viable bounds (allostasis).',
-      gap: 'Conventional AI optimizers treat human attention as infinitely elastic throughput, pushing tasks or notifications with no model of cognitive exhaustion or recovery cycles.',
-      hypothesis: 'Embedding explicit capacity and recovery constraints inspired by biological homeostasis lets decision systems pace work alongside human energy instead of against it.',
-      ref: 'Grounded in Friston (2010), Nature Reviews Neuroscience 11(2):127–138.',
+      bio: 'Living organisms continuously monitor internal physiological variables—energy budgets, autonomic arousal, fatigue, and stress—via anterior insular interoception to maintain viability through predictive allostasis.',
+      gap: 'Conventional AI optimizers lack internal vulnerability or energy-grounded feedback and treat human attention as infinitely elastic throughput.',
+      hypothesis: 'Embedding explicit capacity, recovery, and homeostatic regulation priors lets adaptive decision systems pace interaction alongside real human energy cycles.',
+      ref: 'Grounded in Friston (2010), Craig (2009), Seth (2013), and Man & Damasio (2019).',
     },
     {
       index: '02',
       eyebrow: 'LAYER 02 // AFFECTIVE VALUATION',
       title: 'Liking vs. Wanting',
-      bio: 'Mesocorticolimbic neuroscience distinguishes "wanting" (incentive salience driven by distributed dopamine circuitry) from "liking" (hedonic experience localized to smaller limbic hotspots).',
-      gap: 'Click, engagement, and streak metrics mostly measure compulsive wanting—producing systems that feel draining or hollow even when usage numbers climb.',
-      hypothesis: 'Separating short-term salience from genuine satisfaction allows AI policies to support work that actually feels rewarding, clear, and worthwhile after the session ends.',
-      ref: 'Grounded in Berridge & Kringelbach (2015), Neuron 86(3):646–664.',
+      bio: 'Mesocorticolimbic neuroscience separates motivational "wanting" (incentive salience driven by distributed dopamine circuitry) from hedonic "liking" (satisfaction generated in localized limbic hotspots), while somatic markers rapidly evaluate risk.',
+      gap: 'Engagement, click, and streak metrics mostly capture compulsive wanting—creating fluent tools that feel draining or hollow even as usage rises.',
+      hypothesis: 'Decoupling short-term salience from durable human satisfaction enables AI policies that prioritize clarity, calm progress, and genuine post-session value.',
+      ref: 'Grounded in Damasio (1994), Berridge & Kringelbach (2015), and Barrett (2017).',
     },
     {
       index: '03',
-      eyebrow: 'LAYER 03 // NEURAL COMPUTATION',
-      title: 'Neuromodulated Neural Networks',
-      bio: 'Biological brains layer global chemical signals—dopamine, norepinephrine, serotonin, and acetylcholine—over local synapses to dynamically tune learning rate, exploration, patience, and attention.',
-      gap: 'Standard deep learning optimizes a fixed scalar loss with static hyperparameters during inference, struggling to adapt rapidly to subtle shifts in context or human uncertainty.',
-      hypothesis: 'Modulating neural weights and policy temperature with bio-inspired control signals can yield adaptive networks that respond smoothly to ambiguity and changing user intent.',
-      ref: 'Grounded in Schultz, Dayan & Montague (1997), Science 275:1593–1599; Hassabis et al. (2017), Neuron 95:245–258.',
+      eyebrow: 'LAYER 03 // WORLD MODELS & MEMORY',
+      title: 'Causal World Models & Complementary Memory',
+      bio: 'Humans learn structured causal models of how the world works alongside dual memory systems—fast hippocampal episodic encoding paired with slow neocortical consolidation through replay.',
+      gap: 'Pattern-trained deep networks excel at surface correlations and shortcut rules that break under novel interventions, domain shifts, or low-data regimes.',
+      hypothesis: 'Combining causal, compositional world models with fast/slow complementary memory allows neural AI to generalize beyond training distributions and adapt cleanly from limited examples.',
+      ref: 'Grounded in Kumaran, Hassabis & McClelland (2016), Lake et al. (2017), Pearl (2019), and Geirhos et al. (2020).',
     },
     {
       index: '04',
-      eyebrow: 'LAYER 04 // ORGANIZATIONAL IMPACT',
-      title: 'Flow & Human Productivity',
-      bio: 'Peak creative and analytical output occurs when task challenge matches skill, extraneous working-memory load stays low, and people retain autonomy, competence, and social relatedness.',
-      gap: 'Hyper-automated workflows can erode agency and fragment focus—turning skilled contributors into overwhelmed reviewers fixing constant machine-generated output.',
-      hypothesis: 'By optimizing for cognitive clarity, calibrated pacing, and meaningful agency, human-aligned AI can raise long-term quality and productivity beyond raw automation speed.',
-      ref: 'Grounded in Sweller (1988), Csikszentmihalyi (1990), and Ryan & Deci (2000).',
+      eyebrow: 'LAYER 04 // NEURAL COMPUTATION',
+      title: 'Neuromodulated Neural Networks',
+      bio: 'Biological brains layer global chemical modulators—dopamine, norepinephrine, serotonin, and acetylcholine—over local synapses to dynamically regulate learning rate, explore–exploit gain, patience, and selective attention.',
+      gap: 'Standard deep learning optimizes a fixed scalar loss with frozen inference weights, limiting rapid online adaptation to shifting human intent and uncertainty.',
+      hypothesis: 'Gating sparse, event-driven computation with bio-inspired modulatory signals yields energy-efficient networks that respond fluidly to novelty and ambiguity.',
+      ref: 'Grounded in Schultz, Dayan & Montague (1997), Aston-Jones & Cohen (2005), Hassabis et al. (2017), and Zador et al. (2023).',
+    },
+    {
+      index: '05',
+      eyebrow: 'LAYER 05 // HUMAN–AI COMPLEMENTARITY',
+      title: 'Flow, Agency & Thought Partnership',
+      bio: 'Peak analytical and creative performance emerges when extraneous working-memory load stays low, task challenge matches skill, and people retain autonomy, competence, and social relatedness.',
+      gap: 'Meta-analytic evidence shows human–AI combinations often underperform the best solo agent on decision tasks when tools overwhelm reviewers or obscure model limits.',
+      hypothesis: 'Designing AI as a cognitively calibrated thought partner—rather than a high-cadence draft generator—unlocks genuine complementary gains and sustainable productivity.',
+      ref: 'Grounded in Sweller (1988), Csikszentmihalyi (1990), Ryan & Deci (2000), Collins et al. (2024), and Vaccaro et al. (2024).',
     },
   ];
 
@@ -228,7 +237,6 @@
       return Math.min(max, Math.max(min, val));
     }
 
-    // Smooth inverted-U curve peaking around x = 0.56 (moderate-high optimal arousal)
     function yerkesPerformance(arousal) {
       const peak = 0.56;
       const spread = arousal < peak ? 0.42 : 0.38;
@@ -267,14 +275,12 @@
       cadenceVal.textContent = `${r}%`;
       autonomyVal.textContent = `${a}%`;
 
-      // Throughput-Max AI: pushes raw arousal upward with cadence, compresses human autonomy
       const tpArousal = clamp(0.18 + (c / 100) * 0.42 + (r / 100) * 0.52 - (a / 100) * 0.14, 0.08, 0.96);
       const tpAutonomy = clamp(Math.round(a - r * 0.38 + 8), 8, 95);
       const tpPerf = yerkesPerformance(tpArousal) * (0.72 + (tpAutonomy / 100) * 0.28);
       const tpLoadPct = Math.round(tpArousal * 100);
       const tpFlowPct = Math.round(tpPerf * 100);
 
-      // Bio-Calibrated AI: buffers extraneous cadence, maintains optimal arousal & agency
       const rawTarget = 0.26 + (c / 100) * 0.34 + (r / 100) * 0.14;
       const bioArousal = clamp(rawTarget * 0.68 + 0.56 * 0.32, 0.34, 0.69);
       const bioAutonomy = clamp(Math.round(a * 0.85 + 16), 36, 98);
@@ -321,40 +327,44 @@
   }
 
   /* -------------------------------------------------------------------------
-     5. Neuromodulator Comparator (Science Page)
+     5. Neuromodulator Comparator (Research Page)
      ------------------------------------------------------------------------- */
   const NEURO_DATA = [
     {
       name: 'Dopamine',
       region: 'Ventral tegmental area (VTA) & substantia nigra pars compacta',
-      mode: 'Phasic bursts (prediction error) & tonic levels (vigor / effort)',
-      bio: 'Encodes reward prediction error (RPE)—firing when outcomes exceed expectations and dipping when expected rewards fail to occur. Crucially, dopamine drives motivational "wanting" and action vigor rather than raw hedonic pleasure ("liking") itself.',
-      ai: 'Directly inspired temporal-difference (TD) learning and actor–critic reinforcement learning, where scalar error signals δ update value estimates and policies across sequential decisions.',
-      design: 'Design systems must never conflate dopamine-like engagement spikes with real human benefit. High salience can keep users checking a tool while lowering calm focus and long-term satisfaction.',
+      mode: 'Phasic bursts (prediction error δ) & tonic baseline (motivational vigor / effort allocation)',
+      bio: 'Encodes reward prediction error (RPE)—firing above baseline when outcomes exceed expectations, remaining flat when fully predicted, and dipping when expected rewards fail to occur. Crucially, dopamine drives motivational "wanting" (incentive salience) and action vigor rather than raw hedonic pleasure ("liking") itself.',
+      ai: 'Inspired temporal-difference (TD) learning and actor–critic reinforcement learning, where scalar error signals δ = r + γ·V(s′) − V(s) update value estimates and behavioral policies across sequential decisions.',
+      design: 'Human-aligned systems must never equate dopamine-like salience spikes with genuine human benefit. High notification urgency can elevate short-term interaction while lowering calm focus and long-term satisfaction.',
+      ref: 'Key literature: Schultz, Dayan & Montague (1997), Science 275:1593–1599; Berridge & Kringelbach (2015), Neuron 86(3):646–664.',
     },
     {
       name: 'Norepinephrine',
-      region: 'Locus coeruleus (brainstem noradrenergic hub)',
-      mode: 'Tonic baseline (arousal/exploration) & phasic pulses (salient cue focus)',
-      bio: 'Regulates vigilance, arousal, and the explore–exploit trade-off. Moderate tonic levels support focused engagement, whereas excessively high levels increase distractibility and stress—mirroring the classic inverted-U arousal curve.',
-      ai: 'Analogous to adaptive learning rates, neural gain scaling, entropy bonuses, and softmax policy temperature controlling whether a model exploits known strategies or explores new ones.',
-      design: 'Bio-calibrated interfaces should dampen alert frequency when user arousal or error rates climb, preserving calm, high-precision focus during complex problem solving.',
+      region: 'Locus coeruleus (brainstem noradrenergic hub with ACC/OFC inputs)',
+      mode: 'Phasic pulses (task-relevant exploitation) & tonic modes (arousal / disengagement & exploration)',
+      bio: 'Under Aston-Jones and Cohen’s adaptive gain theory, phasic LC-NE bursts optimize focused performance (exploitation) when current task utility is high, while elevated tonic activity promotes disengagement and search for alternatives (exploration). Excessive tonic drive degrades precision, producing the inverted-U performance curve.',
+      ai: 'Analogous to adaptive neural gain scaling, learning-rate modulation, entropy bonuses, and softmax policy temperature controlling the explore–exploit trade-off across dynamic task environments.',
+      design: 'Bio-calibrated interfaces should dampen alert volume and interruption frequency when user arousal or error rates climb, protecting precision during demanding analytical work.',
+      ref: 'Key literature: Aston-Jones & Cohen (2005), Annual Review of Neuroscience 28; Yerkes & Dodson (1908).',
     },
     {
       name: 'Serotonin',
       region: 'Dorsal and median raphe nuclei',
-      mode: 'Broad modulatory signaling across cortex, amygdala, and striatum',
-      bio: 'Associated with behavioral patience, impulse regulation, mood homeostasis, and weighing long-horizon outcomes or potential losses against immediate impulses.',
-      ai: 'Maps conceptually to the temporal discount factor (γ) in reinforcement learning, risk sensitivity, and multi-timescale credit assignment balancing immediate rewards against durable value.',
-      design: 'Encourages AI decision tools to privilege sustainable outcomes—code maintainability, creative clarity, reduced rework—over reactive short-term bursts that borrow against tomorrow’s focus.',
+      mode: 'Broad tonic & slow modulatory projections across prefrontal cortex, amygdala, and striatum',
+      bio: 'Modulates behavioral patience, impulse regulation, aversive processing, and affective homeostasis—supporting deliberation over delayed outcomes, social context, and potential downside risks rather than reflexive short-term action.',
+      ai: 'Maps conceptually to multi-timescale credit assignment, temporal discount factor (γ) control, and risk-sensitive regularization that weighs durable downstream value against immediate proxy rewards.',
+      design: 'Encourages decision-support architectures that optimize long-horizon outcomes—maintainability, accuracy, lower rework, and sustainable pace—instead of short-term speed bursts that borrow against tomorrow’s focus.',
+      ref: 'Key literature: Friston (2010), Nature Reviews Neuroscience 11(2):127–138; Hassabis et al. (2017), Neuron 95(2):245–258.',
     },
     {
       name: 'Acetylcholine',
       region: 'Basal forebrain & pedunculopontine/laterodorsal tegmental nuclei',
-      mode: 'Cholinergic modulation across hippocampus and sensory/association cortex',
-      bio: 'Supports selective attention, signal-to-noise sharpening, expected uncertainty signaling, and switching the hippocampus between encoding new memories and retrieving existing ones.',
-      ai: 'Parallels attention weighting, precision-weighted prediction errors in predictive coding, and context-gated memory plasticity (deciding when to write new knowledge versus rely on priors).',
-      design: 'Helps AI assistants determine when to surface new context versus stay quiet—filtering noise so human working memory stays focused on the single decision that matters right now.',
+      mode: 'Targeted cholinergic modulation across hippocampus and sensory/association cortex',
+      bio: 'Sharpens selective attention and sensory signal-to-noise ratio, tracks expected uncertainty, and regulates hippocampal–cortical switching between encoding novel episodic traces and retrieving consolidated schemas.',
+      ai: 'Parallels dynamic attention weighting, precision-weighted prediction errors in hierarchical predictive coding, and context-gated complementary learning (when to update fast episodic memory versus rely on slow neocortical priors).',
+      design: 'Informs when an AI assistant should surface new evidence versus stay silent—suppressing irrelevant context so human working memory stays anchored on the single decision that matters.',
+      ref: 'Key literature: Kumaran, Hassabis & McClelland (2016), Trends in Cognitive Sciences 20(7):512–534; Friston (2010).',
     },
   ];
 
@@ -367,6 +377,7 @@
     const elBio = neuroWidget.querySelector('[data-neuro-bio]');
     const elAi = neuroWidget.querySelector('[data-neuro-ai]');
     const elDesign = neuroWidget.querySelector('[data-neuro-design]');
+    const elRef = neuroWidget.querySelector('[data-neuro-ref]');
 
     function selectNeuroTab(index) {
       const item = NEURO_DATA[index];
@@ -382,6 +393,7 @@
       elBio.textContent = item.bio;
       elAi.textContent = item.ai;
       elDesign.textContent = item.design;
+      if (elRef) elRef.textContent = item.ref;
     }
 
     tabs.forEach((tab, index) => {
@@ -402,21 +414,24 @@
   }
 
   /* -------------------------------------------------------------------------
-     6. Searchable & Filterable Scientific Glossary (Science Page)
+     6. Reusable Category Filter + Search Controller
+        Powers both the Scientific Glossary and the Verified Literature Library
      ------------------------------------------------------------------------- */
-  const glossaryWidget = document.querySelector('[data-glossary-widget]');
-  if (glossaryWidget) {
-    const items = Array.from(glossaryWidget.querySelectorAll('.glossary-item'));
-    const filterButtons = Array.from(glossaryWidget.querySelectorAll('.filter-pill'));
-    const searchInput = glossaryWidget.querySelector('#glossary-search');
-    const statusText = glossaryWidget.querySelector('#glossary-status');
-    const emptyState = glossaryWidget.querySelector('#glossary-empty');
-    const resetButton = glossaryWidget.querySelector('#glossary-reset');
+  function initFilterWidget(config) {
+    const root = document.querySelector(config.rootSelector);
+    if (!root) return;
+
+    const items = Array.from(root.querySelectorAll(config.itemSelector));
+    const filterButtons = Array.from(root.querySelectorAll('.filter-pill'));
+    const searchInput = root.querySelector(config.searchSelector);
+    const statusText = root.querySelector(config.statusSelector);
+    const emptyState = root.querySelector(config.emptySelector);
+    const resetButton = root.querySelector(config.resetSelector);
 
     let activeCategory = 'All';
 
-    function applyGlossaryFilter() {
-      const query = (searchInput.value || '').trim().toLowerCase();
+    function applyFilter() {
+      const query = (searchInput && searchInput.value ? searchInput.value : '').trim().toLowerCase();
       let visibleCount = 0;
 
       items.forEach((item) => {
@@ -430,8 +445,10 @@
       });
 
       const catLabel = activeCategory === 'All' ? 'all categories' : activeCategory;
-      statusText.textContent = `Showing ${visibleCount} of ${items.length} terms in ${catLabel}.`;
-      emptyState.hidden = visibleCount > 0;
+      if (statusText) {
+        statusText.textContent = `Showing ${visibleCount} of ${items.length} ${config.unit} in ${catLabel}.`;
+      }
+      if (emptyState) emptyState.hidden = visibleCount > 0;
     }
 
     filterButtons.forEach((btn) => {
@@ -440,24 +457,44 @@
         filterButtons.forEach((b) => {
           b.setAttribute('aria-pressed', String(b === btn));
         });
-        applyGlossaryFilter();
+        applyFilter();
       });
     });
 
-    searchInput.addEventListener('input', applyGlossaryFilter);
+    if (searchInput) searchInput.addEventListener('input', applyFilter);
 
     if (resetButton) {
       resetButton.addEventListener('click', () => {
         activeCategory = 'All';
-        searchInput.value = '';
+        if (searchInput) searchInput.value = '';
         filterButtons.forEach((b) => {
           b.setAttribute('aria-pressed', String((b.getAttribute('data-filter') || '') === 'All'));
         });
-        applyGlossaryFilter();
-        searchInput.focus();
+        applyFilter();
+        if (searchInput) searchInput.focus();
       });
     }
 
-    applyGlossaryFilter();
+    applyFilter();
   }
+
+  initFilterWidget({
+    rootSelector: '[data-glossary-widget]',
+    itemSelector: '.glossary-item',
+    searchSelector: '#glossary-search',
+    statusSelector: '#glossary-status',
+    emptySelector: '#glossary-empty',
+    resetSelector: '#glossary-reset',
+    unit: 'terms',
+  });
+
+  initFilterWidget({
+    rootSelector: '[data-literature-widget]',
+    itemSelector: '.citation-item',
+    searchSelector: '#literature-search',
+    statusSelector: '#literature-status',
+    emptySelector: '#literature-empty',
+    resetSelector: '#literature-reset',
+    unit: 'verified studies',
+  });
 })();
